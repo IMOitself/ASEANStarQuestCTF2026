@@ -246,6 +246,8 @@ for H in roots(trim(poly)):
 
 ![chronos_anomaly](FORENSICS/chronos_anomaly/Screenshot%202026-12-19%20122332.png)
 
+due to file size i decided to delete `$MFT` file
+
 # chronos-anomaly
 
 ## Steps
