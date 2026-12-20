@@ -1,4 +1,5 @@
 # ajccbc-writeups
+<img width="1000" height="838" alt="Screenshot 2026-12-19 125018" src="https://github.com/user-attachments/assets/4674de2c-3c6c-4c57-a2b4-c15994065def" />
 
 ## CRYPTOGRAPHY
 
